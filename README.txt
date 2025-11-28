@@ -1,0 +1,1 @@
+Instala abriendo index.html en un hosting HTTPS y agrega a pantalla de inicio.

@@ -1,0 +1,8 @@
+{
+  "name": "Routine Coach",
+  "short_name": "Coach",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "icons": []
+}
